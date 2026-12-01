@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+pillow
+numpy
+google-genai
+SpeechRecognition
+pyaudio
+pyttsx3
+openwakeword
+pytesseract      # also install the Tesseract program itself (https://github.com/tesseract-ocr/tesseract)
+easyocr

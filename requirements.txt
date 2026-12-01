@@ -1,0 +1,2 @@
+# Canonical runtime dependency list for Vision Assist.
+-r backend/app/requirements.txt

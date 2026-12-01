@@ -1,0 +1,10 @@
+﻿path: datasets/samples/det
+train: images
+val: images
+
+names:
+  0: person
+  56: chair
+  57: couch
+  58: potted plant
+  60: dining table

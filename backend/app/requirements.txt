@@ -1,0 +1,13 @@
+# Runtime dependencies for the Windows desktop assistant.
+google-genai
+python-dotenv
+Pillow
+numpy
+opencv-python
+mediapipe
+PyAudio
+openwakeword
+onnxruntime
+SpeechRecognition
+pyttsx3
+ultralytics

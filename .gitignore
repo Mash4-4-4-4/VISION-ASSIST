@@ -1,0 +1,43 @@
+﻿# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+backend/app/.env
+
+# Local runtime data and generated artifacts
+backend/app/temp_frame.jpg
+backend/app/captured/
+results/*
+!results/README.md
+runs/
+Ultralytics/
+wandb/
+.visionassist_dataset_tmp/
+
+# Evaluation data can contain licensed or personal material
+/datasets/samples/*
+!/datasets/samples/README.md
+
+# Editors / operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+recordings/
+
+# Local editor settings
+.code/settings.json.local
